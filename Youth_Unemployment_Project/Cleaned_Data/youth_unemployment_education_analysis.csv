@@ -1,0 +1,1257 @@
+education_level,country,year,unemployment_rate,observation_flag,geo_type
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2016,16.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2017,15.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2018,13.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2019,13.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2020,14.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2021,15.3,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2022,13.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2023,14.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2024,14.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Austria,2025,16.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2016,33.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2017,30.0,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2018,23.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2019,24.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2020,24.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2021,27.6,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2022,26.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2023,25.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2024,27.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Belgium,2025,28.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2016,30.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2017,25.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2018,22.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2019,15.6,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2020,20.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2021,27.9,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2022,20.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2023,22.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Bulgaria,2025,23.8,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2016,9.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2017,8.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2018,8.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2019,8.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2020,8.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2021,9.3,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2022,7.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2023,8.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2024,10.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Switzerland,2025,8.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2016,25.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2017,35.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2018,27.9,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2019,18.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2020,15.9,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2021,16.4,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2022,23.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2023,23.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2024,19.1,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Cyprus,2025,17.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2016,30.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2017,20.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2018,18.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2019,15.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2020,16.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2021,21.3,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2022,20.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2023,22.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2024,22.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Czechia,2025,26.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2016,11.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2017,11.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2018,10.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2019,8.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2020,11.2,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2021,10.9,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2022,9.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2023,9.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2024,9.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Germany,2025,11.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2016,14.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2017,15.6,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2018,12.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2019,13.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2020,14.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2021,12.2,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2022,11.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2023,12.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2024,17.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Denmark,2025,16.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2016,21.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2017,18.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2018,19.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2019,19.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2020,28.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2021,29.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2022,29.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2023,28.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2024,29.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Estonia,2025,34.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2016,47.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2017,48.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2018,53.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2019,53.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2020,36.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2021,49.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2022,49.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2023,34.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2024,28.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Greece,2025,31.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2016,53.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2017,48.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2018,44.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2019,40.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2020,47.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2021,46.7,bd,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2022,42.2,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2023,39.8,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2024,36.3,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Spain,2025,34.3,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2016,30.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2017,31.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2018,27.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2019,27.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2020,32.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2021,24.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2022,21.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2023,22.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2024,28.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Finland,2025,29.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2016,40.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2017,37.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2018,36.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2019,35.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2020,34.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2021,33.9,bd,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2022,28.4,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2023,30.2,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2024,32.6,bd,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",France,2025,33.5,d,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2016,45.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2017,48.8,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2018,26.3,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2019,43.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2020,54.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2021,34.2,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2022,25.0,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2023,34.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2024,51.9,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Croatia,2025,30.8,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2016,24.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2017,20.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2018,23.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2019,25.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2020,21.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2021,23.4,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2022,21.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2023,23.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2024,29.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Hungary,2025,23.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2016,26.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2017,26.1,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2018,27.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2019,26.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2020,24.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2021,23.0,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2022,17.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2023,17.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2024,16.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Ireland,2025,21.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2016,8.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2017,9.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2018,8.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2019,11.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2020,13.7,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2021,15.6,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2022,11.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2023,11.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2024,12.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Iceland,2025,11.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2016,47.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2017,45.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2018,42.3,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2019,40.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2020,39.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2021,40.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2022,34.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2023,30.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2024,27.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Italy,2025,26.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2016,24.9,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2017,22.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2018,16.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2019,16.9,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2020,29.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2021,25.3,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2022,16.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2023,23.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2024,40.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Lithuania,2025,48.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2016,26.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2017,23.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2018,19.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2019,23.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2020,31.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2021,23.9,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2022,26.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2023,30.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Luxembourg,2024,27.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2016,27.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2017,25.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2018,16.0,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2019,18.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2020,26.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2021,23.5,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2022,23.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2023,21.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2024,19.0,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Latvia,2025,22.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Montenegro,2016,50.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2016,50.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2017,56.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2018,56.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2019,31.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2020,45.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2021,42.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2022,34.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2023,40.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2024,42.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",North Macedonia,2025,37.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2016,20.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2017,20.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2018,20.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2019,21.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2020,22.1,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2021,22.8,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2022,16.0,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2023,28.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2024,15.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Malta,2025,23.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2016,14.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2017,12.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2018,9.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2019,9.2,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2020,11.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2021,12.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2022,10.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2023,11.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2024,11.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Netherlands,2025,10.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2016,15.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2017,14.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2018,13.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2019,13.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2020,14.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2021,18.3,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2022,17.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2023,18.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2024,20.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Norway,2025,23.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2016,26.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2017,21.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2018,16.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2019,11.4,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2020,12.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2021,15.8,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2022,14.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2023,13.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2024,14.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Poland,2025,18.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2016,35.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2017,29.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2018,24.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2019,24.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2020,26.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2021,29.2,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2022,31.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2023,30.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2024,35.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Portugal,2025,32.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2016,17.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2017,16.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2018,15.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2019,17.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2020,16.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2021,27.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2022,27.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2023,31.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2024,35.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Romania,2025,40.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2016,31.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2017,30.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2018,34.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2019,39.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2020,34.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2021,27.5,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2022,34.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2023,34.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2024,32.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Serbia,2025,32.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2016,35.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2017,32.4,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2018,31.4,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2019,35.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2020,38.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2021,40.8,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2022,36.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2023,36.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2024,39.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Sweden,2025,40.9,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2016,23.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2017,17.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2018,11.8,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2019,15.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2020,28.2,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2021,20.3,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2022,18.6,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2023,20.2,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2024,24.5,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovenia,2025,17.4,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2016,46.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2017,44.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2018,43.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2019,53.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2020,54.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2021,64.1,bu,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2022,57.7,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2023,59.0,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2024,59.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Slovakia,2025,35.3,u,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2016,15.2,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2017,15.1,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2018,15.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2019,19.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2020,20.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2021,18.1,b,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2022,14.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2023,12.8,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2024,11.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",Türkiye,2025,11.3,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",United Kingdom,2016,25.5,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",United Kingdom,2017,22.6,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",United Kingdom,2018,18.7,,Country
+"Less than primary, primary and lower secondary education (levels 0-2)",United Kingdom,2019,21.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2016,10.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2017,8.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2018,7.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2019,6.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2020,9.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2021,9.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2022,7.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2023,9.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2024,9.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Austria,2025,8.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2016,17.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2017,16.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2018,14.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2019,11.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2020,14.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2021,17.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2022,15.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2023,14.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2024,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Belgium,2025,14.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2016,15.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2017,11.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2018,10.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2019,7.1,bu,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2020,13.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2021,13.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2022,9.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2023,10.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2024,12.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Bulgaria,2025,12.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2016,8.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2017,7.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2018,7.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2019,7.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2020,8.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2021,7.9,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2022,6.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2023,6.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2024,7.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Switzerland,2025,9.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2016,30.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2017,22.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2018,19.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2019,18.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2020,18.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2021,19.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2022,19.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2023,15.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2024,13.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Cyprus,2025,12.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2016,7.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2017,6.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2018,5.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2019,4.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2020,6.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2021,6.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2022,4.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2023,6.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2024,6.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Czechia,2025,7.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2016,4.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2017,4.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2018,3.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2019,3.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2020,4.9,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2021,4.7,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2022,3.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2023,3.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2024,4.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Germany,2025,4.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2016,9.8,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2017,9.3,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2018,7.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2019,7.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2020,9.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2021,9.4,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2022,8.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2023,10.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2024,11.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Denmark,2025,11.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2016,12.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2017,11.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2018,10.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2019,8.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2020,15.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2021,14.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2022,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2023,15.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2024,16.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Estonia,2025,15.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2016,47.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2017,41.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2018,37.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2019,32.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2020,33.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2021,34.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2022,30.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2023,25.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2024,21.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Greece,2025,17.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2016,41.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2017,35.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2018,31.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2019,30.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2020,35.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2021,33.3,bd,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2022,26.7,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2023,26.5,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2024,24.4,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Spain,2025,22.5,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2016,16.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2017,15.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2018,13.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2019,12.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2020,16.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2021,13.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2022,10.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2023,12.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2024,12.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Finland,2025,16.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2016,23.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2017,21.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2018,20.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2019,18.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2020,19.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2021,18.5,bd,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2022,17.7,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2023,17.0,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2024,18.6,bd,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),France,2025,19.9,d,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2016,30.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2017,25.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2018,23.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2019,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2020,19.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2021,21.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2022,17.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2023,18.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2024,15.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Croatia,2025,17.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2016,10.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2017,8.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2018,7.1,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2019,8.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2020,11.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2021,11.3,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2022,8.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2023,10.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2024,12.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Hungary,2025,12.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2016,17.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2017,14.6,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2018,13.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2019,11.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2020,14.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2021,13.8,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2022,8.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2023,8.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2024,9.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Ireland,2025,10.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2016,4.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2017,5.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2019,5.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2020,6.1,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2021,7.1,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2022,5.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2023,6.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2024,5.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Iceland,2025,4.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2016,34.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2017,31.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2018,28.8,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2019,26.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2020,26.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2021,26.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2022,21.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2023,20.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2024,18.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Italy,2025,18.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2016,15.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2017,13.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2018,10.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2019,13.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2020,21.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2021,14.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2022,12.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2023,14.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2024,14.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Lithuania,2025,12.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2016,15.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2017,10.8,u,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2018,12.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2019,15.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2020,20.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2021,14.3,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2022,14.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Luxembourg,2024,21.2,u,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2016,14.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2017,15.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2018,12.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2019,12.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2020,12.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2021,14.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2022,15.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2023,11.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2024,12.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Latvia,2025,13.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2016,35.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2017,31.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2018,32.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2019,28.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2020,39.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2021,41.1,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2022,29.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2023,21.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2024,26.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Montenegro,2025,20.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2016,46.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2017,44.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2018,43.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2019,35.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2020,34.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2021,35.9,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2022,32.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2023,27.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2024,26.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),North Macedonia,2025,28.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2016,8.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2017,9.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2018,7.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2019,8.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2020,9.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2021,11.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2022,7.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2023,6.2,u,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2024,10.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Malta,2025,9.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2016,8.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2017,6.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2018,5.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2019,5.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2020,7.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2021,7.6,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2022,6.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2023,6.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2024,6.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Netherlands,2025,7.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2016,8.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2017,7.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2018,7.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2019,7.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2020,9.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2021,8.9,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2022,7.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2023,7.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2024,7.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Norway,2025,8.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2016,17.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2017,14.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2018,11.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2019,9.8,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2020,10.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2021,11.7,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2022,10.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2023,12.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2024,11.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Poland,2025,12.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2016,22.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2017,20.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2018,18.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2019,16.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2020,20.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2021,21.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2022,16.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2023,18.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2024,19.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Portugal,2025,17.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2016,21.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2017,19.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2018,16.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2019,16.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2020,18.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2021,19.4,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2022,22.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2023,18.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2024,19.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Romania,2025,22.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2016,34.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2017,31.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2018,28.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2019,25.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2020,25.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2021,25.5,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2022,23.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2023,23.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2024,21.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Serbia,2025,21.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2016,12.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2017,11.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2018,11.0,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2019,11.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2020,16.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2021,13.9,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2022,11.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2023,11.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2024,13.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Sweden,2025,13.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2016,13.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2017,10.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2018,8.2,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2019,7.1,u,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2020,12.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2021,12.3,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2022,9.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2023,9.1,bu,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2024,8.9,u,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovenia,2025,11.5,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2016,18.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2017,14.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2018,10.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2019,11.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2020,16.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2021,16.6,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2022,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2023,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2024,13.3,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Slovakia,2025,12.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2016,21.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2017,22.6,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2018,22.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2019,27.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2020,26.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2021,22.2,b,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2022,19.7,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2023,18.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2024,16.8,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),Türkiye,2025,15.4,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),United Kingdom,2016,11.9,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),United Kingdom,2017,11.1,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),United Kingdom,2018,11.0,,Country
+Upper secondary and post-secondary non-tertiary education (levels 3 and 4),United Kingdom,2019,9.8,,Country
+Tertiary education (levels 5-8),Austria,2016,6.2,,Country
+Tertiary education (levels 5-8),Austria,2017,5.8,,Country
+Tertiary education (levels 5-8),Austria,2018,6.9,,Country
+Tertiary education (levels 5-8),Austria,2019,5.9,,Country
+Tertiary education (levels 5-8),Austria,2020,6.8,,Country
+Tertiary education (levels 5-8),Austria,2021,7.8,b,Country
+Tertiary education (levels 5-8),Austria,2022,6.6,,Country
+Tertiary education (levels 5-8),Austria,2023,6.3,,Country
+Tertiary education (levels 5-8),Austria,2024,7.6,,Country
+Tertiary education (levels 5-8),Austria,2025,9.5,,Country
+Tertiary education (levels 5-8),Belgium,2016,15.1,,Country
+Tertiary education (levels 5-8),Belgium,2017,15.2,b,Country
+Tertiary education (levels 5-8),Belgium,2018,10.6,,Country
+Tertiary education (levels 5-8),Belgium,2019,9.2,,Country
+Tertiary education (levels 5-8),Belgium,2020,10.2,,Country
+Tertiary education (levels 5-8),Belgium,2021,12.9,b,Country
+Tertiary education (levels 5-8),Belgium,2022,10.1,,Country
+Tertiary education (levels 5-8),Belgium,2023,10.4,,Country
+Tertiary education (levels 5-8),Belgium,2024,9.5,,Country
+Tertiary education (levels 5-8),Belgium,2025,10.6,,Country
+Tertiary education (levels 5-8),Switzerland,2016,7.2,u,Country
+Tertiary education (levels 5-8),Switzerland,2017,6.3,u,Country
+Tertiary education (levels 5-8),Switzerland,2018,7.7,u,Country
+Tertiary education (levels 5-8),Switzerland,2019,6.9,u,Country
+Tertiary education (levels 5-8),Switzerland,2020,7.3,u,Country
+Tertiary education (levels 5-8),Switzerland,2021,6.6,bu,Country
+Tertiary education (levels 5-8),Switzerland,2022,6.9,u,Country
+Tertiary education (levels 5-8),Switzerland,2023,9.6,,Country
+Tertiary education (levels 5-8),Switzerland,2024,7.0,u,Country
+Tertiary education (levels 5-8),Switzerland,2025,7.4,u,Country
+Tertiary education (levels 5-8),Cyprus,2016,28.9,,Country
+Tertiary education (levels 5-8),Cyprus,2017,24.1,,Country
+Tertiary education (levels 5-8),Cyprus,2018,19.3,,Country
+Tertiary education (levels 5-8),Cyprus,2019,15.5,u,Country
+Tertiary education (levels 5-8),Cyprus,2020,16.3,u,Country
+Tertiary education (levels 5-8),Cyprus,2021,14.7,bu,Country
+Tertiary education (levels 5-8),Cyprus,2022,14.5,,Country
+Tertiary education (levels 5-8),Cyprus,2023,14.8,u,Country
+Tertiary education (levels 5-8),Cyprus,2024,7.5,u,Country
+Tertiary education (levels 5-8),Cyprus,2025,14.2,u,Country
+Tertiary education (levels 5-8),Czechia,2016,6.3,u,Country
+Tertiary education (levels 5-8),Czechia,2017,5.7,u,Country
+Tertiary education (levels 5-8),Czechia,2018,3.9,u,Country
+Tertiary education (levels 5-8),Czechia,2019,3.9,u,Country
+Tertiary education (levels 5-8),Czechia,2020,7.3,u,Country
+Tertiary education (levels 5-8),Czechia,2021,3.9,bu,Country
+Tertiary education (levels 5-8),Czechia,2022,3.8,u,Country
+Tertiary education (levels 5-8),Czechia,2023,5.7,u,Country
+Tertiary education (levels 5-8),Czechia,2024,6.5,u,Country
+Tertiary education (levels 5-8),Germany,2016,3.6,,Country
+Tertiary education (levels 5-8),Germany,2017,3.7,,Country
+Tertiary education (levels 5-8),Germany,2018,3.7,,Country
+Tertiary education (levels 5-8),Germany,2019,3.1,,Country
+Tertiary education (levels 5-8),Germany,2021,4.7,bu,Country
+Tertiary education (levels 5-8),Germany,2022,3.8,u,Country
+Tertiary education (levels 5-8),Germany,2023,3.7,u,Country
+Tertiary education (levels 5-8),Germany,2024,5.1,u,Country
+Tertiary education (levels 5-8),Germany,2025,5.7,,Country
+Tertiary education (levels 5-8),Denmark,2016,12.5,bu,Country
+Tertiary education (levels 5-8),Denmark,2017,11.8,bu,Country
+Tertiary education (levels 5-8),Denmark,2018,13.2,u,Country
+Tertiary education (levels 5-8),Denmark,2019,7.8,u,Country
+Tertiary education (levels 5-8),Denmark,2020,9.8,u,Country
+Tertiary education (levels 5-8),Denmark,2021,11.5,bu,Country
+Tertiary education (levels 5-8),Denmark,2022,12.1,u,Country
+Tertiary education (levels 5-8),Denmark,2023,10.8,bu,Country
+Tertiary education (levels 5-8),Denmark,2024,11.2,u,Country
+Tertiary education (levels 5-8),Denmark,2025,14.2,,Country
+Tertiary education (levels 5-8),Greece,2016,46.1,,Country
+Tertiary education (levels 5-8),Greece,2017,48.4,,Country
+Tertiary education (levels 5-8),Greece,2018,40.7,,Country
+Tertiary education (levels 5-8),Greece,2019,37.6,,Country
+Tertiary education (levels 5-8),Greece,2020,39.6,,Country
+Tertiary education (levels 5-8),Greece,2021,34.0,b,Country
+Tertiary education (levels 5-8),Greece,2022,27.3,,Country
+Tertiary education (levels 5-8),Greece,2023,30.0,,Country
+Tertiary education (levels 5-8),Greece,2024,26.7,,Country
+Tertiary education (levels 5-8),Greece,2025,22.0,,Country
+Tertiary education (levels 5-8),Spain,2016,31.7,,Country
+Tertiary education (levels 5-8),Spain,2017,25.9,,Country
+Tertiary education (levels 5-8),Spain,2018,21.9,,Country
+Tertiary education (levels 5-8),Spain,2019,23.3,,Country
+Tertiary education (levels 5-8),Spain,2020,29.0,,Country
+Tertiary education (levels 5-8),Spain,2021,24.6,bd,Country
+Tertiary education (levels 5-8),Spain,2022,19.8,d,Country
+Tertiary education (levels 5-8),Spain,2023,19.8,d,Country
+Tertiary education (levels 5-8),Spain,2024,19.5,d,Country
+Tertiary education (levels 5-8),Spain,2025,19.2,d,Country
+Tertiary education (levels 5-8),France,2016,15.5,,Country
+Tertiary education (levels 5-8),France,2017,12.5,,Country
+Tertiary education (levels 5-8),France,2018,12.0,,Country
+Tertiary education (levels 5-8),France,2019,11.6,,Country
+Tertiary education (levels 5-8),France,2020,13.2,,Country
+Tertiary education (levels 5-8),France,2021,12.6,bd,Country
+Tertiary education (levels 5-8),France,2022,11.0,d,Country
+Tertiary education (levels 5-8),France,2023,11.2,d,Country
+Tertiary education (levels 5-8),France,2024,12.6,bd,Country
+Tertiary education (levels 5-8),France,2025,13.4,d,Country
+Tertiary education (levels 5-8),Croatia,2016,27.8,u,Country
+Tertiary education (levels 5-8),Croatia,2017,33.7,u,Country
+Tertiary education (levels 5-8),Croatia,2018,27.3,u,Country
+Tertiary education (levels 5-8),Croatia,2019,18.8,u,Country
+Tertiary education (levels 5-8),Croatia,2020,26.0,u,Country
+Tertiary education (levels 5-8),Croatia,2021,22.5,bu,Country
+Tertiary education (levels 5-8),Croatia,2022,21.8,u,Country
+Tertiary education (levels 5-8),Croatia,2023,15.4,u,Country
+Tertiary education (levels 5-8),Croatia,2024,19.0,u,Country
+Tertiary education (levels 5-8),Croatia,2025,17.1,u,Country
+Tertiary education (levels 5-8),Hungary,2019,9.5,u,Country
+Tertiary education (levels 5-8),Hungary,2021,11.6,bu,Country
+Tertiary education (levels 5-8),Hungary,2023,8.9,u,Country
+Tertiary education (levels 5-8),Hungary,2024,9.3,u,Country
+Tertiary education (levels 5-8),Hungary,2025,11.4,u,Country
+Tertiary education (levels 5-8),Ireland,2016,10.2,,Country
+Tertiary education (levels 5-8),Ireland,2017,8.9,b,Country
+Tertiary education (levels 5-8),Ireland,2018,7.9,,Country
+Tertiary education (levels 5-8),Ireland,2019,7.8,u,Country
+Tertiary education (levels 5-8),Ireland,2020,12.3,,Country
+Tertiary education (levels 5-8),Ireland,2021,11.6,b,Country
+Tertiary education (levels 5-8),Ireland,2022,8.5,u,Country
+Tertiary education (levels 5-8),Ireland,2023,9.2,u,Country
+Tertiary education (levels 5-8),Ireland,2024,8.7,u,Country
+Tertiary education (levels 5-8),Ireland,2025,8.1,u,Country
+Tertiary education (levels 5-8),Italy,2016,28.5,,Country
+Tertiary education (levels 5-8),Italy,2017,27.2,,Country
+Tertiary education (levels 5-8),Italy,2018,25.4,b,Country
+Tertiary education (levels 5-8),Italy,2019,20.1,,Country
+Tertiary education (levels 5-8),Italy,2020,26.5,,Country
+Tertiary education (levels 5-8),Italy,2021,23.3,b,Country
+Tertiary education (levels 5-8),Italy,2022,17.0,,Country
+Tertiary education (levels 5-8),Italy,2023,19.4,,Country
+Tertiary education (levels 5-8),Italy,2024,14.3,,Country
+Tertiary education (levels 5-8),Italy,2025,21.0,,Country
+Tertiary education (levels 5-8),Lithuania,2016,8.0,u,Country
+Tertiary education (levels 5-8),Lithuania,2017,8.8,u,Country
+Tertiary education (levels 5-8),Lithuania,2018,10.9,u,Country
+Tertiary education (levels 5-8),Lithuania,2019,6.6,u,Country
+Tertiary education (levels 5-8),Lithuania,2020,7.9,u,Country
+Tertiary education (levels 5-8),Lithuania,2021,8.6,bu,Country
+Tertiary education (levels 5-8),Lithuania,2022,9.6,u,Country
+Tertiary education (levels 5-8),Lithuania,2023,7.8,u,Country
+Tertiary education (levels 5-8),Lithuania,2024,12.4,u,Country
+Tertiary education (levels 5-8),Lithuania,2025,6.2,u,Country
+Tertiary education (levels 5-8),Luxembourg,2021,11.5,bu,Country
+Tertiary education (levels 5-8),Latvia,2016,16.2,u,Country
+Tertiary education (levels 5-8),Latvia,2017,17.9,u,Country
+Tertiary education (levels 5-8),Montenegro,2020,42.0,u,Country
+Tertiary education (levels 5-8),North Macedonia,2016,52.8,,Country
+Tertiary education (levels 5-8),North Macedonia,2017,50.4,,Country
+Tertiary education (levels 5-8),North Macedonia,2018,47.4,,Country
+Tertiary education (levels 5-8),North Macedonia,2019,40.1,,Country
+Tertiary education (levels 5-8),North Macedonia,2020,37.3,,Country
+Tertiary education (levels 5-8),North Macedonia,2021,32.1,b,Country
+Tertiary education (levels 5-8),North Macedonia,2022,36.4,,Country
+Tertiary education (levels 5-8),North Macedonia,2023,31.2,,Country
+Tertiary education (levels 5-8),North Macedonia,2024,28.9,,Country
+Tertiary education (levels 5-8),North Macedonia,2025,27.3,,Country
+Tertiary education (levels 5-8),Malta,2020,9.9,u,Country
+Tertiary education (levels 5-8),Netherlands,2016,6.1,,Country
+Tertiary education (levels 5-8),Netherlands,2017,5.2,,Country
+Tertiary education (levels 5-8),Netherlands,2018,4.5,,Country
+Tertiary education (levels 5-8),Netherlands,2019,4.6,b,Country
+Tertiary education (levels 5-8),Netherlands,2020,6.4,,Country
+Tertiary education (levels 5-8),Netherlands,2021,6.7,b,Country
+Tertiary education (levels 5-8),Netherlands,2022,5.9,,Country
+Tertiary education (levels 5-8),Netherlands,2023,6.5,,Country
+Tertiary education (levels 5-8),Netherlands,2024,7.6,,Country
+Tertiary education (levels 5-8),Netherlands,2025,8.2,,Country
+Tertiary education (levels 5-8),Norway,2016,5.2,,Country
+Tertiary education (levels 5-8),Poland,2016,13.4,,Country
+Tertiary education (levels 5-8),Poland,2017,11.3,,Country
+Tertiary education (levels 5-8),Poland,2018,9.8,,Country
+Tertiary education (levels 5-8),Poland,2019,7.8,bu,Country
+Tertiary education (levels 5-8),Poland,2020,10.4,u,Country
+Tertiary education (levels 5-8),Poland,2021,10.1,bu,Country
+Tertiary education (levels 5-8),Poland,2022,9.7,u,Country
+Tertiary education (levels 5-8),Poland,2023,6.5,u,Country
+Tertiary education (levels 5-8),Poland,2024,6.7,u,Country
+Tertiary education (levels 5-8),Poland,2025,8.1,u,Country
+Tertiary education (levels 5-8),Portugal,2016,29.7,,Country
+Tertiary education (levels 5-8),Portugal,2017,23.3,,Country
+Tertiary education (levels 5-8),Portugal,2018,18.9,,Country
+Tertiary education (levels 5-8),Portugal,2019,17.2,,Country
+Tertiary education (levels 5-8),Portugal,2020,23.9,,Country
+Tertiary education (levels 5-8),Portugal,2021,24.2,b,Country
+Tertiary education (levels 5-8),Portugal,2022,16.6,,Country
+Tertiary education (levels 5-8),Portugal,2023,18.9,,Country
+Tertiary education (levels 5-8),Portugal,2024,18.0,,Country
+Tertiary education (levels 5-8),Portugal,2025,18.3,,Country
+Tertiary education (levels 5-8),Romania,2016,22.7,u,Country
+Tertiary education (levels 5-8),Romania,2017,13.5,u,Country
+Tertiary education (levels 5-8),Romania,2018,15.1,u,Country
+Tertiary education (levels 5-8),Romania,2019,14.4,u,Country
+Tertiary education (levels 5-8),Romania,2021,18.3,bu,Country
+Tertiary education (levels 5-8),Romania,2022,16.1,u,Country
+Tertiary education (levels 5-8),Romania,2023,18.5,u,Country
+Tertiary education (levels 5-8),Romania,2024,21.9,u,Country
+Tertiary education (levels 5-8),Romania,2025,19.9,u,Country
+Tertiary education (levels 5-8),Serbia,2016,44.2,,Country
+Tertiary education (levels 5-8),Serbia,2017,35.9,,Country
+Tertiary education (levels 5-8),Serbia,2018,34.4,,Country
+Tertiary education (levels 5-8),Serbia,2019,29.7,,Country
+Tertiary education (levels 5-8),Serbia,2020,29.3,,Country
+Tertiary education (levels 5-8),Serbia,2021,28.2,b,Country
+Tertiary education (levels 5-8),Serbia,2022,15.7,u,Country
+Tertiary education (levels 5-8),Serbia,2023,28.8,,Country
+Tertiary education (levels 5-8),Serbia,2024,24.6,,Country
+Tertiary education (levels 5-8),Serbia,2025,30.9,,Country
+Tertiary education (levels 5-8),Sweden,2016,10.2,,Country
+Tertiary education (levels 5-8),Sweden,2017,9.5,,Country
+Tertiary education (levels 5-8),Sweden,2018,8.4,b,Country
+Tertiary education (levels 5-8),Sweden,2019,11.0,,Country
+Tertiary education (levels 5-8),Sweden,2020,13.5,,Country
+Tertiary education (levels 5-8),Sweden,2021,10.5,bu,Country
+Tertiary education (levels 5-8),Sweden,2022,9.5,u,Country
+Tertiary education (levels 5-8),Sweden,2023,13.8,,Country
+Tertiary education (levels 5-8),Sweden,2024,15.3,,Country
+Tertiary education (levels 5-8),Sweden,2025,13.6,,Country
+Tertiary education (levels 5-8),Slovenia,2016,13.4,u,Country
+Tertiary education (levels 5-8),Slovenia,2017,9.1,u,Country
+Tertiary education (levels 5-8),Slovenia,2018,8.6,u,Country
+Tertiary education (levels 5-8),Slovenia,2020,14.1,u,Country
+Tertiary education (levels 5-8),Slovakia,2016,26.2,,Country
+Tertiary education (levels 5-8),Slovakia,2017,23.2,,Country
+Tertiary education (levels 5-8),Türkiye,2016,30.3,,Country
+Tertiary education (levels 5-8),Türkiye,2017,33.6,,Country
+Tertiary education (levels 5-8),Türkiye,2018,30.1,,Country
+Tertiary education (levels 5-8),Türkiye,2019,35.0,,Country
+Tertiary education (levels 5-8),Türkiye,2020,35.2,,Country
+Tertiary education (levels 5-8),Türkiye,2021,33.2,b,Country
+Tertiary education (levels 5-8),Türkiye,2022,28.4,,Country
+Tertiary education (levels 5-8),Türkiye,2023,25.0,,Country
+Tertiary education (levels 5-8),Türkiye,2024,24.9,,Country
+Tertiary education (levels 5-8),Türkiye,2025,23.7,,Country
+Tertiary education (levels 5-8),United Kingdom,2016,8.0,,Country
+Tertiary education (levels 5-8),United Kingdom,2017,7.8,,Country
+Tertiary education (levels 5-8),United Kingdom,2018,7.5,,Country
+Tertiary education (levels 5-8),United Kingdom,2019,8.7,,Country
+All ISCED 2011 levels,Austria,2016,11.2,,Country
+All ISCED 2011 levels,Austria,2017,9.8,,Country
+All ISCED 2011 levels,Austria,2018,9.4,,Country
+All ISCED 2011 levels,Austria,2019,8.5,,Country
+All ISCED 2011 levels,Austria,2020,10.5,,Country
+All ISCED 2011 levels,Austria,2021,11.0,b,Country
+All ISCED 2011 levels,Austria,2022,9.5,,Country
+All ISCED 2011 levels,Austria,2023,10.4,,Country
+All ISCED 2011 levels,Austria,2024,10.3,,Country
+All ISCED 2011 levels,Austria,2025,11.5,,Country
+All ISCED 2011 levels,Belgium,2016,20.1,,Country
+All ISCED 2011 levels,Belgium,2017,19.3,b,Country
+All ISCED 2011 levels,Belgium,2018,15.8,,Country
+All ISCED 2011 levels,Belgium,2019,14.2,,Country
+All ISCED 2011 levels,Belgium,2020,15.3,,Country
+All ISCED 2011 levels,Belgium,2021,18.2,b,Country
+All ISCED 2011 levels,Belgium,2022,16.4,,Country
+All ISCED 2011 levels,Belgium,2023,16.1,,Country
+All ISCED 2011 levels,Belgium,2024,17.4,,Country
+All ISCED 2011 levels,Belgium,2025,17.4,,Country
+All ISCED 2011 levels,Bulgaria,2016,17.2,,Country
+All ISCED 2011 levels,Bulgaria,2017,12.9,,Country
+All ISCED 2011 levels,Bulgaria,2018,12.7,,Country
+All ISCED 2011 levels,Bulgaria,2019,8.8,b,Country
+All ISCED 2011 levels,Bulgaria,2020,14.2,,Country
+All ISCED 2011 levels,Bulgaria,2021,15.8,b,Country
+All ISCED 2011 levels,Bulgaria,2022,10.6,,Country
+All ISCED 2011 levels,Bulgaria,2023,12.1,,Country
+All ISCED 2011 levels,Bulgaria,2024,12.3,b,Country
+All ISCED 2011 levels,Bulgaria,2025,13.1,,Country
+All ISCED 2011 levels,Switzerland,2016,8.6,,Country
+All ISCED 2011 levels,Switzerland,2017,8.1,,Country
+All ISCED 2011 levels,Switzerland,2018,7.9,,Country
+All ISCED 2011 levels,Switzerland,2019,8.0,,Country
+All ISCED 2011 levels,Switzerland,2020,8.6,,Country
+All ISCED 2011 levels,Switzerland,2021,8.3,b,Country
+All ISCED 2011 levels,Switzerland,2022,6.8,,Country
+All ISCED 2011 levels,Switzerland,2023,7.9,,Country
+All ISCED 2011 levels,Switzerland,2024,8.2,,Country
+All ISCED 2011 levels,Switzerland,2025,8.8,,Country
+All ISCED 2011 levels,Cyprus,2016,29.1,,Country
+All ISCED 2011 levels,Cyprus,2017,24.7,,Country
+All ISCED 2011 levels,Cyprus,2018,20.2,,Country
+All ISCED 2011 levels,Cyprus,2019,17.6,,Country
+All ISCED 2011 levels,Cyprus,2020,17.6,,Country
+All ISCED 2011 levels,Cyprus,2021,17.3,b,Country
+All ISCED 2011 levels,Cyprus,2022,18.1,,Country
+All ISCED 2011 levels,Cyprus,2023,16.5,,Country
+All ISCED 2011 levels,Cyprus,2024,13.0,,Country
+All ISCED 2011 levels,Cyprus,2025,13.5,,Country
+All ISCED 2011 levels,Czechia,2016,10.5,,Country
+All ISCED 2011 levels,Czechia,2017,7.9,,Country
+All ISCED 2011 levels,Czechia,2018,6.7,,Country
+All ISCED 2011 levels,Czechia,2019,5.6,,Country
+All ISCED 2011 levels,Czechia,2020,8.0,,Country
+All ISCED 2011 levels,Czechia,2021,8.2,b,Country
+All ISCED 2011 levels,Czechia,2022,6.8,,Country
+All ISCED 2011 levels,Czechia,2023,8.3,,Country
+All ISCED 2011 levels,Czechia,2024,9.1,,Country
+All ISCED 2011 levels,Czechia,2025,10.4,,Country
+All ISCED 2011 levels,Germany,2016,7.1,,Country
+All ISCED 2011 levels,Germany,2017,6.8,,Country
+All ISCED 2011 levels,Germany,2018,6.2,,Country
+All ISCED 2011 levels,Germany,2019,5.8,,Country
+All ISCED 2011 levels,Germany,2020,7.1,b,Country
+All ISCED 2011 levels,Germany,2021,7.0,b,Country
+All ISCED 2011 levels,Germany,2022,6.0,,Country
+All ISCED 2011 levels,Germany,2023,5.9,,Country
+All ISCED 2011 levels,Germany,2024,6.6,,Country
+All ISCED 2011 levels,Germany,2025,7.1,,Country
+All ISCED 2011 levels,Denmark,2016,12.2,b,Country
+All ISCED 2011 levels,Denmark,2017,12.4,b,Country
+All ISCED 2011 levels,Denmark,2018,10.5,,Country
+All ISCED 2011 levels,Denmark,2019,10.1,,Country
+All ISCED 2011 levels,Denmark,2020,11.7,,Country
+All ISCED 2011 levels,Denmark,2021,10.8,b,Country
+All ISCED 2011 levels,Denmark,2022,10.6,,Country
+All ISCED 2011 levels,Denmark,2023,11.5,b,Country
+All ISCED 2011 levels,Denmark,2024,14.6,,Country
+All ISCED 2011 levels,Denmark,2025,13.8,,Country
+All ISCED 2011 levels,Estonia,2016,14.1,,Country
+All ISCED 2011 levels,Estonia,2017,12.2,,Country
+All ISCED 2011 levels,Estonia,2018,12.1,,Country
+All ISCED 2011 levels,Estonia,2019,11.7,,Country
+All ISCED 2011 levels,Estonia,2020,18.5,,Country
+All ISCED 2011 levels,Estonia,2021,16.7,b,Country
+All ISCED 2011 levels,Estonia,2022,18.6,,Country
+All ISCED 2011 levels,Estonia,2023,17.3,,Country
+All ISCED 2011 levels,Estonia,2024,19.1,,Country
+All ISCED 2011 levels,Estonia,2025,20.7,,Country
+All ISCED 2011 levels,Greece,2016,47.3,,Country
+All ISCED 2011 levels,Greece,2017,43.6,,Country
+All ISCED 2011 levels,Greece,2018,39.9,,Country
+All ISCED 2011 levels,Greece,2019,35.2,,Country
+All ISCED 2011 levels,Greece,2020,35.0,,Country
+All ISCED 2011 levels,Greece,2021,35.5,b,Country
+All ISCED 2011 levels,Greece,2022,31.4,,Country
+All ISCED 2011 levels,Greece,2023,26.7,,Country
+All ISCED 2011 levels,Greece,2024,22.5,,Country
+All ISCED 2011 levels,Greece,2025,19.1,,Country
+All ISCED 2011 levels,Spain,2016,44.4,,Country
+All ISCED 2011 levels,Spain,2017,38.6,,Country
+All ISCED 2011 levels,Spain,2018,34.3,,Country
+All ISCED 2011 levels,Spain,2019,32.5,,Country
+All ISCED 2011 levels,Spain,2020,38.3,,Country
+All ISCED 2011 levels,Spain,2021,35.0,bd,Country
+All ISCED 2011 levels,Spain,2022,29.7,d,Country
+All ISCED 2011 levels,Spain,2023,28.7,d,Country
+All ISCED 2011 levels,Spain,2024,26.5,d,Country
+All ISCED 2011 levels,Spain,2025,24.9,d,Country
+All ISCED 2011 levels,Finland,2016,20.1,,Country
+All ISCED 2011 levels,Finland,2017,20.1,,Country
+All ISCED 2011 levels,Finland,2018,17.0,,Country
+All ISCED 2011 levels,Finland,2019,17.2,,Country
+All ISCED 2011 levels,Finland,2020,21.4,,Country
+All ISCED 2011 levels,Finland,2021,17.1,b,Country
+All ISCED 2011 levels,Finland,2022,14.2,,Country
+All ISCED 2011 levels,Finland,2023,16.2,,Country
+All ISCED 2011 levels,Finland,2024,18.8,,Country
+All ISCED 2011 levels,Finland,2025,21.8,,Country
+All ISCED 2011 levels,France,2016,24.5,,Country
+All ISCED 2011 levels,France,2017,22.1,,Country
+All ISCED 2011 levels,France,2018,20.8,,Country
+All ISCED 2011 levels,France,2019,19.5,,Country
+All ISCED 2011 levels,France,2020,20.2,,Country
+All ISCED 2011 levels,France,2021,18.9,bd,Country
+All ISCED 2011 levels,France,2022,17.3,d,Country
+All ISCED 2011 levels,France,2023,17.2,d,Country
+All ISCED 2011 levels,France,2024,18.8,bd,Country
+All ISCED 2011 levels,France,2025,19.8,d,Country
+All ISCED 2011 levels,Croatia,2016,30.9,,Country
+All ISCED 2011 levels,Croatia,2017,27.4,,Country
+All ISCED 2011 levels,Croatia,2018,23.5,,Country
+All ISCED 2011 levels,Croatia,2019,16.7,,Country
+All ISCED 2011 levels,Croatia,2020,20.6,,Country
+All ISCED 2011 levels,Croatia,2021,21.5,b,Country
+All ISCED 2011 levels,Croatia,2022,17.7,,Country
+All ISCED 2011 levels,Croatia,2023,18.9,,Country
+All ISCED 2011 levels,Croatia,2024,16.8,,Country
+All ISCED 2011 levels,Croatia,2025,18.3,,Country
+All ISCED 2011 levels,Hungary,2016,12.9,,Country
+All ISCED 2011 levels,Hungary,2017,10.7,,Country
+All ISCED 2011 levels,Hungary,2018,10.2,b,Country
+All ISCED 2011 levels,Hungary,2019,11.5,,Country
+All ISCED 2011 levels,Hungary,2020,12.9,,Country
+All ISCED 2011 levels,Hungary,2021,13.6,b,Country
+All ISCED 2011 levels,Hungary,2022,10.6,,Country
+All ISCED 2011 levels,Hungary,2023,12.8,,Country
+All ISCED 2011 levels,Hungary,2024,15.2,,Country
+All ISCED 2011 levels,Hungary,2025,13.9,,Country
+All ISCED 2011 levels,Ireland,2016,16.8,,Country
+All ISCED 2011 levels,Ireland,2017,14.4,b,Country
+All ISCED 2011 levels,Ireland,2018,13.8,,Country
+All ISCED 2011 levels,Ireland,2019,12.5,,Country
+All ISCED 2011 levels,Ireland,2020,15.3,,Country
+All ISCED 2011 levels,Ireland,2021,14.6,b,Country
+All ISCED 2011 levels,Ireland,2022,10.1,,Country
+All ISCED 2011 levels,Ireland,2023,10.7,,Country
+All ISCED 2011 levels,Ireland,2024,10.6,,Country
+All ISCED 2011 levels,Ireland,2025,11.8,,Country
+All ISCED 2011 levels,Iceland,2016,6.5,,Country
+All ISCED 2011 levels,Iceland,2017,7.9,,Country
+All ISCED 2011 levels,Iceland,2018,6.1,,Country
+All ISCED 2011 levels,Iceland,2019,8.7,,Country
+All ISCED 2011 levels,Iceland,2020,10.0,b,Country
+All ISCED 2011 levels,Iceland,2021,12.1,b,Country
+All ISCED 2011 levels,Iceland,2022,8.7,,Country
+All ISCED 2011 levels,Iceland,2023,8.8,,Country
+All ISCED 2011 levels,Iceland,2024,8.9,,Country
+All ISCED 2011 levels,Iceland,2025,8.8,,Country
+All ISCED 2011 levels,Italy,2016,37.8,,Country
+All ISCED 2011 levels,Italy,2017,34.7,,Country
+All ISCED 2011 levels,Italy,2018,32.2,b,Country
+All ISCED 2011 levels,Italy,2019,29.1,,Country
+All ISCED 2011 levels,Italy,2020,29.7,,Country
+All ISCED 2011 levels,Italy,2021,29.7,b,Country
+All ISCED 2011 levels,Italy,2022,23.7,,Country
+All ISCED 2011 levels,Italy,2023,22.7,,Country
+All ISCED 2011 levels,Italy,2024,20.3,,Country
+All ISCED 2011 levels,Italy,2025,20.6,,Country
+All ISCED 2011 levels,Lithuania,2016,14.5,,Country
+All ISCED 2011 levels,Lithuania,2017,13.3,,Country
+All ISCED 2011 levels,Lithuania,2018,11.1,,Country
+All ISCED 2011 levels,Lithuania,2019,11.9,,Country
+All ISCED 2011 levels,Lithuania,2020,19.6,,Country
+All ISCED 2011 levels,Lithuania,2021,14.3,b,Country
+All ISCED 2011 levels,Lithuania,2022,11.9,,Country
+All ISCED 2011 levels,Lithuania,2023,13.8,,Country
+All ISCED 2011 levels,Lithuania,2024,16.2,,Country
+All ISCED 2011 levels,Lithuania,2025,14.1,,Country
+All ISCED 2011 levels,Luxembourg,2016,18.9,,Country
+All ISCED 2011 levels,Luxembourg,2017,15.4,,Country
+All ISCED 2011 levels,Luxembourg,2018,14.2,,Country
+All ISCED 2011 levels,Luxembourg,2019,17.0,,Country
+All ISCED 2011 levels,Luxembourg,2020,23.2,,Country
+All ISCED 2011 levels,Luxembourg,2021,16.9,b,Country
+All ISCED 2011 levels,Luxembourg,2022,17.6,,Country
+All ISCED 2011 levels,Luxembourg,2023,18.8,,Country
+All ISCED 2011 levels,Luxembourg,2024,21.6,,Country
+All ISCED 2011 levels,Luxembourg,2025,19.4,,Country
+All ISCED 2011 levels,Latvia,2016,17.3,,Country
+All ISCED 2011 levels,Latvia,2017,17.0,,Country
+All ISCED 2011 levels,Latvia,2018,12.2,,Country
+All ISCED 2011 levels,Latvia,2019,12.4,,Country
+All ISCED 2011 levels,Latvia,2020,14.9,,Country
+All ISCED 2011 levels,Latvia,2021,14.8,b,Country
+All ISCED 2011 levels,Latvia,2022,15.3,,Country
+All ISCED 2011 levels,Latvia,2023,12.3,,Country
+All ISCED 2011 levels,Latvia,2024,13.6,,Country
+All ISCED 2011 levels,Latvia,2025,14.8,,Country
+All ISCED 2011 levels,Montenegro,2016,35.9,,Country
+All ISCED 2011 levels,Montenegro,2017,31.7,,Country
+All ISCED 2011 levels,Montenegro,2018,29.4,,Country
+All ISCED 2011 levels,Montenegro,2019,28.8,b,Country
+All ISCED 2011 levels,Montenegro,2020,41.1,,Country
+All ISCED 2011 levels,Montenegro,2021,38.6,b,Country
+All ISCED 2011 levels,Montenegro,2022,29.1,,Country
+All ISCED 2011 levels,Montenegro,2023,19.7,,Country
+All ISCED 2011 levels,Montenegro,2024,25.8,,Country
+All ISCED 2011 levels,Montenegro,2025,20.9,,Country
+All ISCED 2011 levels,North Macedonia,2016,48.2,,Country
+All ISCED 2011 levels,North Macedonia,2017,46.7,,Country
+All ISCED 2011 levels,North Macedonia,2018,45.4,,Country
+All ISCED 2011 levels,North Macedonia,2019,35.6,,Country
+All ISCED 2011 levels,North Macedonia,2020,35.7,,Country
+All ISCED 2011 levels,North Macedonia,2021,36.1,b,Country
+All ISCED 2011 levels,North Macedonia,2022,32.7,,Country
+All ISCED 2011 levels,North Macedonia,2023,29.4,,Country
+All ISCED 2011 levels,North Macedonia,2024,28.9,,Country
+All ISCED 2011 levels,North Macedonia,2025,29.4,,Country
+All ISCED 2011 levels,Malta,2016,10.7,,Country
+All ISCED 2011 levels,Malta,2017,10.6,,Country
+All ISCED 2011 levels,Malta,2018,9.4,,Country
+All ISCED 2011 levels,Malta,2019,10.1,,Country
+All ISCED 2011 levels,Malta,2020,11.5,,Country
+All ISCED 2011 levels,Malta,2021,10.9,b,Country
+All ISCED 2011 levels,Malta,2022,8.3,,Country
+All ISCED 2011 levels,Malta,2023,9.6,,Country
+All ISCED 2011 levels,Malta,2024,11.0,,Country
+All ISCED 2011 levels,Malta,2025,10.7,,Country
+All ISCED 2011 levels,Netherlands,2016,10.8,,Country
+All ISCED 2011 levels,Netherlands,2017,8.9,,Country
+All ISCED 2011 levels,Netherlands,2018,7.2,,Country
+All ISCED 2011 levels,Netherlands,2019,6.7,b,Country
+All ISCED 2011 levels,Netherlands,2020,9.1,,Country
+All ISCED 2011 levels,Netherlands,2021,9.3,b,Country
+All ISCED 2011 levels,Netherlands,2022,7.6,,Country
+All ISCED 2011 levels,Netherlands,2023,8.2,,Country
+All ISCED 2011 levels,Netherlands,2024,8.7,,Country
+All ISCED 2011 levels,Netherlands,2025,8.8,,Country
+All ISCED 2011 levels,Norway,2016,11.2,,Country
+All ISCED 2011 levels,Norway,2017,10.4,,Country
+All ISCED 2011 levels,Norway,2018,9.7,,Country
+All ISCED 2011 levels,Norway,2019,10.0,,Country
+All ISCED 2011 levels,Norway,2020,11.3,,Country
+All ISCED 2011 levels,Norway,2021,12.6,b,Country
+All ISCED 2011 levels,Norway,2022,10.0,,Country
+All ISCED 2011 levels,Norway,2023,11.0,,Country
+All ISCED 2011 levels,Norway,2024,12.1,,Country
+All ISCED 2011 levels,Norway,2025,14.0,,Country
+All ISCED 2011 levels,Poland,2016,17.7,,Country
+All ISCED 2011 levels,Poland,2017,14.8,,Country
+All ISCED 2011 levels,Poland,2018,11.7,,Country
+All ISCED 2011 levels,Poland,2019,9.7,b,Country
+All ISCED 2011 levels,Poland,2020,10.8,,Country
+All ISCED 2011 levels,Poland,2021,11.9,b,Country
+All ISCED 2011 levels,Poland,2022,10.8,,Country
+All ISCED 2011 levels,Poland,2023,11.4,,Country
+All ISCED 2011 levels,Poland,2024,10.8,,Country
+All ISCED 2011 levels,Poland,2025,12.2,,Country
+All ISCED 2011 levels,Portugal,2016,27.8,,Country
+All ISCED 2011 levels,Portugal,2017,23.8,,Country
+All ISCED 2011 levels,Portugal,2018,20.2,,Country
+All ISCED 2011 levels,Portugal,2019,18.3,,Country
+All ISCED 2011 levels,Portugal,2020,22.5,,Country
+All ISCED 2011 levels,Portugal,2021,23.4,b,Country
+All ISCED 2011 levels,Portugal,2022,19.2,,Country
+All ISCED 2011 levels,Portugal,2023,20.5,,Country
+All ISCED 2011 levels,Portugal,2024,21.6,,Country
+All ISCED 2011 levels,Portugal,2025,19.5,,Country
+All ISCED 2011 levels,Romania,2016,20.6,,Country
+All ISCED 2011 levels,Romania,2017,18.3,,Country
+All ISCED 2011 levels,Romania,2018,16.2,,Country
+All ISCED 2011 levels,Romania,2019,16.8,,Country
+All ISCED 2011 levels,Romania,2020,17.3,,Country
+All ISCED 2011 levels,Romania,2021,21.0,b,Country
+All ISCED 2011 levels,Romania,2022,22.8,,Country
+All ISCED 2011 levels,Romania,2023,21.8,,Country
+All ISCED 2011 levels,Romania,2024,23.9,,Country
+All ISCED 2011 levels,Romania,2025,26.1,,Country
+All ISCED 2011 levels,Serbia,2016,34.9,,Country
+All ISCED 2011 levels,Serbia,2017,31.9,,Country
+All ISCED 2011 levels,Serbia,2018,29.7,,Country
+All ISCED 2011 levels,Serbia,2019,27.5,,Country
+All ISCED 2011 levels,Serbia,2020,26.6,,Country
+All ISCED 2011 levels,Serbia,2021,26.0,b,Country
+All ISCED 2011 levels,Serbia,2022,24.3,,Country
+All ISCED 2011 levels,Serbia,2023,25.0,,Country
+All ISCED 2011 levels,Serbia,2024,23.0,,Country
+All ISCED 2011 levels,Serbia,2025,23.4,,Country
+All ISCED 2011 levels,Sweden,2016,18.9,,Country
+All ISCED 2011 levels,Sweden,2017,17.9,,Country
+All ISCED 2011 levels,Sweden,2018,17.4,b,Country
+All ISCED 2011 levels,Sweden,2019,20.1,,Country
+All ISCED 2011 levels,Sweden,2020,23.9,,Country
+All ISCED 2011 levels,Sweden,2021,24.7,b,Country
+All ISCED 2011 levels,Sweden,2022,21.7,,Country
+All ISCED 2011 levels,Sweden,2023,22.1,,Country
+All ISCED 2011 levels,Sweden,2024,24.3,,Country
+All ISCED 2011 levels,Sweden,2025,24.3,,Country
+All ISCED 2011 levels,Slovenia,2016,15.2,,Country
+All ISCED 2011 levels,Slovenia,2017,11.2,,Country
+All ISCED 2011 levels,Slovenia,2018,8.8,,Country
+All ISCED 2011 levels,Slovenia,2019,8.1,,Country
+All ISCED 2011 levels,Slovenia,2020,14.2,,Country
+All ISCED 2011 levels,Slovenia,2021,12.8,b,Country
+All ISCED 2011 levels,Slovenia,2022,10.1,,Country
+All ISCED 2011 levels,Slovenia,2023,9.9,b,Country
+All ISCED 2011 levels,Slovenia,2024,10.9,,Country
+All ISCED 2011 levels,Slovenia,2025,12.1,,Country
+All ISCED 2011 levels,Slovakia,2016,22.2,,Country
+All ISCED 2011 levels,Slovakia,2017,18.9,,Country
+All ISCED 2011 levels,Slovakia,2018,14.9,,Country
+All ISCED 2011 levels,Slovakia,2019,16.1,,Country
+All ISCED 2011 levels,Slovakia,2020,19.3,,Country
+All ISCED 2011 levels,Slovakia,2021,20.6,b,Country
+All ISCED 2011 levels,Slovakia,2022,19.9,,Country
+All ISCED 2011 levels,Slovakia,2023,19.8,,Country
+All ISCED 2011 levels,Slovakia,2024,19.2,,Country
+All ISCED 2011 levels,Slovakia,2025,15.3,,Country
+All ISCED 2011 levels,Türkiye,2016,19.5,,Country
+All ISCED 2011 levels,Türkiye,2017,20.5,,Country
+All ISCED 2011 levels,Türkiye,2018,20.2,,Country
+All ISCED 2011 levels,Türkiye,2019,25.2,,Country
+All ISCED 2011 levels,Türkiye,2020,25.1,,Country
+All ISCED 2011 levels,Türkiye,2021,22.7,b,Country
+All ISCED 2011 levels,Türkiye,2022,19.5,,Country
+All ISCED 2011 levels,Türkiye,2023,17.5,,Country
+All ISCED 2011 levels,Türkiye,2024,16.4,,Country
+All ISCED 2011 levels,Türkiye,2025,15.4,,Country
+All ISCED 2011 levels,United Kingdom,2016,13.0,,Country
+All ISCED 2011 levels,United Kingdom,2017,12.1,,Country
+All ISCED 2011 levels,United Kingdom,2018,11.3,,Country
+All ISCED 2011 levels,United Kingdom,2019,11.2,,Country

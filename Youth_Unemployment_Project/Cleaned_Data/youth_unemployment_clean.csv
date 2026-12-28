@@ -1,0 +1,361 @@
+country,year,unemployment_rate,observation_flag,geo_type
+Austria,2016,12.0,,Country
+Austria,2017,10.5,,Country
+Austria,2018,10.0,,Country
+Austria,2019,9.1,,Country
+Austria,2020,11.7,,Country
+Austria,2021,11.0,,Country
+Austria,2022,9.5,,Country
+Austria,2023,10.4,,Country
+Austria,2024,10.3,,Country
+Austria,2025,11.5,,Country
+Bosnia and Herzegovina,2021,38.3,,Country
+Bosnia and Herzegovina,2022,35.1,,Country
+Bosnia and Herzegovina,2023,30.1,,Country
+Bosnia and Herzegovina,2024,30.2,,Country
+Bosnia and Herzegovina,2025,32.5,,Country
+Belgium,2016,20.3,,Country
+Belgium,2017,19.4,b,Country
+Belgium,2018,16.0,,Country
+Belgium,2019,14.5,,Country
+Belgium,2020,15.9,,Country
+Belgium,2021,18.2,,Country
+Belgium,2022,16.4,,Country
+Belgium,2023,16.1,,Country
+Belgium,2024,17.4,,Country
+Belgium,2025,17.4,,Country
+Bulgaria,2016,20.4,,Country
+Bulgaria,2017,16.1,,Country
+Bulgaria,2018,15.9,,Country
+Bulgaria,2019,12.1,b,Country
+Bulgaria,2020,17.5,,Country
+Bulgaria,2021,15.8,,Country
+Bulgaria,2022,10.6,,Country
+Bulgaria,2023,12.1,,Country
+Bulgaria,2024,12.3,b,Country
+Bulgaria,2025,13.1,,Country
+Switzerland,2016,8.6,,Country
+Switzerland,2017,8.1,,Country
+Switzerland,2018,7.9,,Country
+Switzerland,2019,8.0,,Country
+Switzerland,2020,8.6,,Country
+Switzerland,2021,8.3,,Country
+Switzerland,2022,6.8,,Country
+Switzerland,2023,7.9,,Country
+Switzerland,2024,8.2,,Country
+Switzerland,2025,8.8,,Country
+Cyprus,2016,29.1,,Country
+Cyprus,2017,24.7,,Country
+Cyprus,2018,20.2,,Country
+Cyprus,2019,17.6,,Country
+Cyprus,2020,17.6,,Country
+Cyprus,2021,17.3,,Country
+Cyprus,2022,18.1,,Country
+Cyprus,2023,16.5,,Country
+Cyprus,2024,13.0,,Country
+Cyprus,2025,13.5,,Country
+Czechia,2016,10.5,,Country
+Czechia,2017,7.9,,Country
+Czechia,2018,6.7,,Country
+Czechia,2019,5.6,,Country
+Czechia,2020,8.0,,Country
+Czechia,2021,8.2,,Country
+Czechia,2022,6.8,,Country
+Czechia,2023,8.3,,Country
+Czechia,2024,9.1,,Country
+Czechia,2025,10.4,,Country
+Germany,2016,7.5,,Country
+Germany,2017,7.2,,Country
+Germany,2018,6.6,,Country
+Germany,2019,6.1,,Country
+Germany,2020,7.9,b,Country
+Germany,2021,7.0,,Country
+Germany,2022,6.0,,Country
+Germany,2023,5.9,,Country
+Germany,2024,6.6,,Country
+Germany,2025,7.1,,Country
+Denmark,2016,12.2,b,Country
+Denmark,2017,12.4,b,Country
+Denmark,2018,10.5,,Country
+Denmark,2019,10.1,,Country
+Denmark,2020,11.7,,Country
+Denmark,2021,10.8,,Country
+Denmark,2022,10.6,,Country
+Denmark,2023,11.5,b,Country
+Denmark,2024,14.6,,Country
+Denmark,2025,13.8,,Country
+Euro area – 21 countries (from 2026),2016,21.6,,Regional Aggregate
+Euro area – 21 countries (from 2026),2017,19.4,,Regional Aggregate
+Euro area – 21 countries (from 2026),2018,17.6,,Regional Aggregate
+Euro area – 21 countries (from 2026),2019,16.3,,Regional Aggregate
+Euro area – 21 countries (from 2026),2020,18.2,,Regional Aggregate
+Euro area – 21 countries (from 2026),2021,17.0,,Regional Aggregate
+Euro area – 21 countries (from 2026),2022,14.6,,Regional Aggregate
+Euro area – 21 countries (from 2026),2023,14.5,,Regional Aggregate
+Euro area – 21 countries (from 2026),2024,14.7,,Regional Aggregate
+Euro area – 21 countries (from 2026),2025,14.9,,Regional Aggregate
+Estonia,2016,14.0,,Country
+Estonia,2017,12.1,,Country
+Estonia,2018,12.0,,Country
+Estonia,2019,11.6,,Country
+Estonia,2020,18.3,,Country
+Estonia,2021,16.7,,Country
+Estonia,2022,18.6,,Country
+Estonia,2023,17.3,,Country
+Estonia,2024,19.1,,Country
+Estonia,2025,20.7,,Country
+Greece,2016,48.2,,Country
+Greece,2017,44.5,,Country
+Greece,2018,41.2,,Country
+Greece,2019,37.5,,Country
+Greece,2020,38.0,,Country
+Greece,2021,35.5,,Country
+Greece,2022,31.4,,Country
+Greece,2023,26.7,,Country
+Greece,2024,22.5,,Country
+Greece,2025,19.1,,Country
+Spain,2016,44.4,,Country
+Spain,2017,38.6,,Country
+Spain,2018,34.3,,Country
+Spain,2019,32.5,,Country
+Spain,2020,38.3,,Country
+Spain,2021,35.0,d,Country
+Spain,2022,29.7,d,Country
+Spain,2023,28.7,d,Country
+Spain,2024,26.5,d,Country
+Spain,2025,24.9,d,Country
+European Union - 27 countries (from 2020),2016,20.7,,Regional Aggregate
+European Union - 27 countries (from 2020),2017,18.6,,Regional Aggregate
+European Union - 27 countries (from 2020),2018,16.7,,Regional Aggregate
+European Union - 27 countries (from 2020),2019,15.7,,Regional Aggregate
+European Union - 27 countries (from 2020),2020,17.6,,Regional Aggregate
+European Union - 27 countries (from 2020),2021,16.7,,Regional Aggregate
+European Union - 27 countries (from 2020),2022,14.6,,Regional Aggregate
+European Union - 27 countries (from 2020),2023,14.6,,Regional Aggregate
+European Union - 27 countries (from 2020),2024,15.0,,Regional Aggregate
+European Union - 27 countries (from 2020),2025,15.2,,Regional Aggregate
+Finland,2016,20.5,,Country
+Finland,2017,20.0,,Country
+Finland,2018,17.3,,Country
+Finland,2019,17.7,,Country
+Finland,2020,21.0,,Country
+Finland,2021,17.1,,Country
+Finland,2022,14.2,,Country
+Finland,2023,16.2,,Country
+Finland,2024,18.8,,Country
+Finland,2025,21.8,,Country
+France,2016,26.0,,Country
+France,2017,23.6,,Country
+France,2018,22.1,,Country
+France,2019,20.8,,Country
+France,2020,21.6,,Country
+France,2021,18.9,d,Country
+France,2022,17.4,d,Country
+France,2023,17.3,d,Country
+France,2024,18.8,d,Country
+France,2025,19.8,d,Country
+Croatia,2016,30.9,,Country
+Croatia,2017,27.4,,Country
+Croatia,2018,23.5,,Country
+Croatia,2019,16.7,,Country
+Croatia,2020,20.6,,Country
+Croatia,2021,21.5,,Country
+Croatia,2022,17.7,,Country
+Croatia,2023,18.9,,Country
+Croatia,2024,16.8,,Country
+Croatia,2025,18.3,,Country
+Hungary,2016,12.7,,Country
+Hungary,2017,10.5,,Country
+Hungary,2018,9.9,b,Country
+Hungary,2019,11.4,,Country
+Hungary,2020,12.7,,Country
+Hungary,2021,13.6,,Country
+Hungary,2022,10.6,,Country
+Hungary,2023,12.8,,Country
+Hungary,2024,15.2,,Country
+Hungary,2025,13.9,,Country
+Ireland,2016,16.8,,Country
+Ireland,2017,14.4,,Country
+Ireland,2018,13.8,,Country
+Ireland,2019,12.5,,Country
+Ireland,2020,15.8,,Country
+Ireland,2021,14.6,b,Country
+Ireland,2022,10.1,,Country
+Ireland,2023,10.7,,Country
+Ireland,2024,10.6,,Country
+Ireland,2025,11.8,,Country
+Iceland,2016,6.5,,Country
+Iceland,2017,7.9,,Country
+Iceland,2018,6.1,,Country
+Iceland,2019,8.7,,Country
+Iceland,2020,10.0,b,Country
+Iceland,2021,12.1,,Country
+Iceland,2022,8.7,,Country
+Iceland,2023,8.8,,Country
+Iceland,2024,9.1,,Country
+Iceland,2025,9.5,,Country
+Italy,2016,37.7,,Country
+Italy,2017,34.6,,Country
+Italy,2018,32.2,b,Country
+Italy,2019,29.2,,Country
+Italy,2020,29.8,,Country
+Italy,2021,29.7,,Country
+Italy,2022,23.7,,Country
+Italy,2023,22.7,,Country
+Italy,2024,20.3,,Country
+Italy,2025,20.6,,Country
+Lithuania,2016,14.5,,Country
+Lithuania,2017,13.3,,Country
+Lithuania,2018,11.1,,Country
+Lithuania,2019,11.9,,Country
+Lithuania,2020,19.6,,Country
+Lithuania,2021,14.3,,Country
+Lithuania,2022,11.9,,Country
+Lithuania,2023,13.8,,Country
+Lithuania,2024,16.2,,Country
+Lithuania,2025,14.1,,Country
+Luxembourg,2016,18.9,,Country
+Luxembourg,2017,15.4,,Country
+Luxembourg,2018,14.2,,Country
+Luxembourg,2019,17.0,,Country
+Luxembourg,2020,23.2,,Country
+Luxembourg,2021,16.9,,Country
+Luxembourg,2022,17.6,,Country
+Luxembourg,2023,18.8,,Country
+Luxembourg,2024,21.6,,Country
+Luxembourg,2025,19.4,,Country
+Latvia,2016,17.5,,Country
+Latvia,2017,17.0,,Country
+Latvia,2018,12.2,,Country
+Latvia,2019,12.7,,Country
+Latvia,2020,14.9,,Country
+Latvia,2021,14.8,,Country
+Latvia,2022,15.3,,Country
+Latvia,2023,12.3,,Country
+Latvia,2024,13.6,,Country
+Latvia,2025,14.8,,Country
+Montenegro,2016,35.9,,Country
+Montenegro,2017,31.7,,Country
+Montenegro,2018,29.4,,Country
+Montenegro,2019,25.2,,Country
+Montenegro,2020,36.0,,Country
+North Macedonia,2016,48.2,,Country
+North Macedonia,2017,46.7,,Country
+North Macedonia,2018,45.4,,Country
+North Macedonia,2019,35.6,,Country
+North Macedonia,2020,35.7,,Country
+North Macedonia,2021,36.1,b,Country
+North Macedonia,2022,32.7,,Country
+North Macedonia,2023,29.4,,Country
+North Macedonia,2024,28.9,,Country
+North Macedonia,2025,29.4,,Country
+Malta,2016,10.7,,Country
+Malta,2017,10.6,,Country
+Malta,2018,9.4,,Country
+Malta,2019,10.1,,Country
+Malta,2020,11.5,,Country
+Malta,2021,9.9,,Country
+Malta,2022,9.0,,Country
+Malta,2023,9.2,,Country
+Malta,2024,9.2,,Country
+Malta,2025,9.6,,Country
+Netherlands,2016,12.1,,Country
+Netherlands,2017,10.4,,Country
+Netherlands,2018,8.9,,Country
+Netherlands,2019,8.5,,Country
+Netherlands,2020,10.6,,Country
+Netherlands,2021,9.3,,Country
+Netherlands,2022,7.6,,Country
+Netherlands,2023,8.2,,Country
+Netherlands,2024,8.7,,Country
+Netherlands,2025,8.8,,Country
+Norway,2016,13.0,,Country
+Norway,2017,12.6,,Country
+Norway,2018,11.4,,Country
+Norway,2019,11.7,,Country
+Norway,2020,13.2,,Country
+Norway,2021,12.6,,Country
+Norway,2022,10.0,,Country
+Norway,2023,11.0,,Country
+Norway,2024,12.1,,Country
+Norway,2025,14.0,,Country
+Poland,2016,17.8,,Country
+Poland,2017,14.9,,Country
+Poland,2018,11.8,,Country
+Poland,2019,9.7,b,Country
+Poland,2020,10.8,,Country
+Poland,2021,11.9,,Country
+Poland,2022,10.8,,Country
+Poland,2023,11.4,,Country
+Poland,2024,10.8,,Country
+Poland,2025,12.2,,Country
+Portugal,2016,27.8,,Country
+Portugal,2017,23.8,,Country
+Portugal,2018,20.2,,Country
+Portugal,2019,18.4,,Country
+Portugal,2020,22.4,,Country
+Portugal,2021,23.4,,Country
+Portugal,2022,19.2,,Country
+Portugal,2023,20.5,,Country
+Portugal,2024,21.6,,Country
+Portugal,2025,19.5,,Country
+Romania,2016,25.9,,Country
+Romania,2017,23.0,,Country
+Romania,2018,20.5,,Country
+Romania,2019,21.0,,Country
+Romania,2020,21.6,,Country
+Romania,2021,21.0,,Country
+Romania,2022,22.8,,Country
+Romania,2023,21.8,,Country
+Romania,2024,23.9,,Country
+Romania,2025,26.1,,Country
+Serbia,2016,36.2,,Country
+Serbia,2017,33.1,,Country
+Serbia,2018,30.9,,Country
+Serbia,2019,29.3,,Country
+Serbia,2020,27.3,,Country
+Serbia,2021,26.0,,Country
+Serbia,2022,24.3,,Country
+Serbia,2023,25.0,,Country
+Serbia,2024,23.0,,Country
+Serbia,2025,23.4,,Country
+Sweden,2016,18.2,,Country
+Sweden,2017,17.1,,Country
+Sweden,2018,16.8,,Country
+Sweden,2019,19.3,,Country
+Sweden,2020,23.6,,Country
+Sweden,2021,24.7,,Country
+Sweden,2022,21.7,,Country
+Sweden,2023,22.1,,Country
+Sweden,2024,24.3,,Country
+Sweden,2025,24.3,,Country
+Slovenia,2016,15.3,,Country
+Slovenia,2017,11.3,,Country
+Slovenia,2018,8.9,,Country
+Slovenia,2019,8.1,,Country
+Slovenia,2020,14.3,,Country
+Slovenia,2021,12.8,,Country
+Slovenia,2022,10.1,,Country
+Slovenia,2023,9.9,,Country
+Slovenia,2024,10.9,,Country
+Slovenia,2025,12.1,,Country
+Slovakia,2016,23.4,,Country
+Slovakia,2017,20.0,,Country
+Slovakia,2018,15.8,,Country
+Slovakia,2019,17.1,,Country
+Slovakia,2020,20.4,,Country
+Slovakia,2021,20.6,,Country
+Slovakia,2022,19.9,,Country
+Slovakia,2023,19.8,,Country
+Slovakia,2024,19.2,,Country
+Slovakia,2025,15.3,,Country
+Türkiye,2016,19.5,,Country
+Türkiye,2017,20.5,,Country
+Türkiye,2018,20.2,,Country
+Türkiye,2019,25.2,,Country
+Türkiye,2020,25.1,,Country
+Türkiye,2021,22.7,b,Country
+Türkiye,2022,19.5,,Country
+Türkiye,2023,17.5,,Country
+Türkiye,2024,16.4,,Country
+Türkiye,2025,15.4,,Country
